@@ -1,0 +1,13 @@
+dependencies {
+    compileOnly group: "com.liferay.portal", name: "release.dxp.api"
+    
+    // Essenciais para Searcher, Queries e SearchRequestBuilder
+    compileOnly group: "com.liferay", name: "com.liferay.portal.search.api"
+    compileOnly group: "com.liferay", name: "com.liferay.portal.search.engine.adapter.api"
+
+    compileOnly group: "biz.aQute.bnd", name: "biz.aQute.bnd.annotation", version: "6.3.1"
+    compileOnly group: "com.fasterxml.jackson.core", name: "jackson-annotations", version: "2.10.5"
+    compileOnly group: "org.osgi", name: "org.osgi.annotation.versioning", version: "1.1.0"
+    compileOnly group: "org.osgi", name: "org.osgi.service.component.annotations", version: "1.4.0"
+    compileOnly group: "javax.ws.rs", name: "javax.ws.rs-api", version: "2.1.1"
+}
